@@ -260,7 +260,7 @@ importers:
     optionalDependencies:
       '@rollup/rollup-linux-x64-gnu':
         specifier: '*'
-        version: 4.70.1
+        version: 4.70.2
 
 packages:
 
@@ -1334,6 +1334,12 @@ packages:
 
   '@rollup/rollup-linux-x64-gnu@4.70.1':
     resolution: {integrity: sha512-4mCojUvhNFH2gs9JFCYz9kg572HR/WdKuiEMgRdgXsybencFq/mnEwiQYSwN6o/J2Zu6Z1cojTlaQuqxnFTnlw==}
+    cpu: [x64]
+    os: [linux]
+    libc: [glibc]
+
+  '@rollup/rollup-linux-x64-gnu@4.70.2':
+    resolution: {integrity: sha512-CSinGpzV571qR8QVGzfWCcI2HTuy6iIA/xyJslHbaG10Cv4nD7aGklxLwJNozEmE6kxe2zPsKp1MC2HTW73meA==}
     cpu: [x64]
     os: [linux]
     libc: [glibc]
@@ -5279,6 +5285,9 @@ snapshots:
     optional: true
 
   '@rollup/rollup-linux-x64-gnu@4.70.1':
+    optional: true
+
+  '@rollup/rollup-linux-x64-gnu@4.70.2':
     optional: true
 
   '@rollup/rollup-linux-x64-musl@4.70.1':
